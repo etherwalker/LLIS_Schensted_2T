@@ -11,7 +11,7 @@
 | Technology | 7 nm |
 | Instructions sets |	MMX (+), SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4A, x86-64, AES, AVX, AVX2, FMA3, SHA |
 | Turbo Mode | supported, enabled |
-| Max turbo frequency | 3.80 MHz |
+| Max turbo frequency | 3.80 GHz |
 
 | Motherboard & System | |
 | :--- | :--- |
